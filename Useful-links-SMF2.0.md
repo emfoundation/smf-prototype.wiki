@@ -16,6 +16,10 @@ Folder with other relevant [documents related to the audience research](https://
 
 SMF 2.0 [UX Research Plan](https://docs.google.com/document/d/1CDHF-m7OgZD1BhFGSSjppWUv14J3dP8dPoYH3JPHwTQ/edit) (March - April 2018)
 
+### Branding
+
+SMF2.0 Branding [star & sentences ](https://docs.google.com/document/d/1Yj_aE_suPAp2Bl3RUVbttkNhrk7hLhdFv-0QPuNMLGU/edit)
+
 ### Prototype:
 
 SMF 2.0 Prototype Workshop 1: [Agenda and outcomes](https://docs.google.com/document/d/1SyzoKVUxZ0_pn29MHo0sz24Iuf6_gFhBlN1vMyTIPvs/edit) (March 2018)
