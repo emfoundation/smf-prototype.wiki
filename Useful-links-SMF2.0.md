@@ -32,8 +32,7 @@ SMF 2.0 Prototype [Features and User Stories document](https://docs.google.com/d
 
 SMF2.0 Prototype & Research: [What we want to learn depending on the audience](https://docs.google.com/spreadsheets/d/1eNHdTZev2ixr49VlVf5oA_4K4swzdHQ6BrE6YIy_L24/edit#gid=221596811)
 
-SMF2.0 Prototype [User flow](https://drive.google.com/drive/folders/1ODOhd-72Yh4DvO0SKMgqZzNk7eAbtQtT)
-
+SMF2.0 Prototype [User flow](https://drive.google.com/open?id=18J_AdUCA7l7IrMVUJdf6pHZuBuC8c2E6)
 ### Content:
 
 The first SMF 2.0 prototype will be focused on fibers and fashion. Here is the doc with the
