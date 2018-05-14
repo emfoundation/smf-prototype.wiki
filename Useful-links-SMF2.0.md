@@ -1,5 +1,7 @@
 ### General:
 
+SMF2.0 [Project Planning 2018](https://docs.google.com/spreadsheets/d/1wVA41BX0OjB_CHUJAKntvF9vz4q2FnYDhbBHrfzL1dQ/edit?ts=5a5cd1e8#gid=1803535338) 
+
 [SMF 2.0 HUB](https://drive.google.com/drive/folders/0B0Q9kSnEpt1_Ynl4REtQYllmNVE) with all the folders relevant to the project
 
 SMF 2.0 [General Overview 2018](https://docs.google.com/presentation/d/1o2aR651MYoEQB7LJiIkC0XGgSywLZTF2IdTihNKPBg8/edit#slide=id.p3)
@@ -35,5 +37,8 @@ SMF2.0 Prototype & Research: [What we want to learn depending on the audience](h
 SMF2.0 Prototype [User flow](https://drive.google.com/open?id=18J_AdUCA7l7IrMVUJdf6pHZuBuC8c2E6)
 ### Content:
 
-The first SMF 2.0 prototype will be focused on fibers and fashion. Here is the doc with the
-[content review and full list of assets](https://docs.google.com/spreadsheets/d/1Y6E3FwHdlcwdJDueLeu2XxfPOpkbI3wLOtYVJcT53Co/edit#gid=0) curated by Dale.
+The first SMF 2.0 prototype will be focused on fibers and fashion. Here is the MASTER doc with the
+[content review and the full list of assets](https://docs.google.com/spreadsheets/d/1Y6E3FwHdlcwdJDueLeu2XxfPOpkbI3wLOtYVJcT53Co/edit#gid=0) curated by Dale.
+
+Fibers Prototype [Content + Context](https://docs.google.com/document/d/1mLBDCmPR8fVbqOOHJRBQuYRnN2MgDIzROKy7vb7u9fU/edit#heading=h.dmhnw81j6omv)
+
