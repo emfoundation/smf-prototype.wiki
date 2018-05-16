@@ -1,1 +1,3 @@
-The page you are looking for has not been created yet, but Dale is working on it. Yay!
+**Big Question** - a curated collection of content (around a specific topic or focus area) designed to be explored in any order
+
+**Learning Path** - a curated collection of content designed to be followed sequentially.
