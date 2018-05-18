@@ -42,3 +42,5 @@ The first SMF 2.0 prototype will be focused on fibers and fashion. Here is the M
 
 Fibers Prototype [Content + Context](https://docs.google.com/document/d/1mLBDCmPR8fVbqOOHJRBQuYRnN2MgDIzROKy7vb7u9fU/edit#heading=h.dmhnw81j6omv)
 
+[Static text](https://docs.google.com/document/d/1-Wn-uOw75Lz7ZfmmlP-3svm4ijUmqn6xMbhvb3e1juQ/edit#heading=h.y7utb94us03z) for Prototype 1
+
