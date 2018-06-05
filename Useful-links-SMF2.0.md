@@ -17,6 +17,7 @@ Folder with other relevant [documents related to the audience research](https://
 ### Design:
 
 Invision Prototype [here](https://invis.io/4GK2O9YDWPN#/292264954_Landing)
+
 Mobile Design Folder [here](https://drive.google.com/open?id=1ndbn19FrtZ0HzV2vLovI-Sux9yf_M8hx)
 
 ### UX:
