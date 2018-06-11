@@ -8,6 +8,9 @@ SMF 2.0 [General Overview 2018](https://docs.google.com/presentation/d/1o2aR651M
 
 [Learning Objectives 2018](https://docs.google.com/spreadsheets/d/1l76m0OX0MM-gvr_Ylpjp89RIlYV35EiD-Is5311Vc4I/edit#gid=0)
 
+Staging site:
+http://smfprototype.circulareconomy.space/
+
 ### Audience:
 
 Detailed [Core Audiences](https://drive.google.com/drive/folders/11211NiY9U9og_IgHM1BdUXZBHgxUfbDC) document
