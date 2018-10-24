@@ -35,6 +35,8 @@ SMF2.0 Initial [Style Guide](https://docs.google.com/document/d/1OQfHuSfVegwRbC9
 
 Project Mercury - [Design Sprint 2018](https://docs.google.com/presentation/d/16s9VEaj01eF310N6Q_eMz7EkJgqbz_PYI0yh-sU-wdM/edit#slide=id.p3)
 
+Design Sprint [Planning, timeline and tasks](https://docs.google.com/document/d/1ipqqeebbhrB1IYJtgOW9fHD6KLyTnACqQ8oVmR72AlQ/edit)
+
 GAnalytics Group - [CE page on EMF site](https://docs.google.com/spreadsheets/d/1sSMWhY95zEmPJlWzf6_NxcrbRaDunmObsXqFL1Wp1uI/edit#gid=1894077569)
 
 ### Content:
