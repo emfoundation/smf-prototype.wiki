@@ -1,8 +1,10 @@
-### General:
+### General Project Polestar:
 
-SMF2.0 [Project Planning 2018](https://docs.google.com/spreadsheets/d/1wVA41BX0OjB_CHUJAKntvF9vz4q2FnYDhbBHrfzL1dQ/edit?ts=5a5cd1e8#gid=1803535338) 
+Project Polestar Vision- [Project Update September 2018](https://docs.google.com/presentation/d/1slbapMVFa_USEUBCdOoHOpzitwGJZF77HIJK1eXABAI/edit#slide=id.g3f0acdbcaa_1_58)
 
-[SMF 2.0 HUB](https://drive.google.com/drive/folders/0B0Q9kSnEpt1_Ynl4REtQYllmNVE) with all the folders relevant to the project
+Project Polestar - General Planing [Project Planning 2018](https://docs.google.com/spreadsheets/d/1wVA41BX0OjB_CHUJAKntvF9vz4q2FnYDhbBHrfzL1dQ/edit?ts=5a5cd1e8#gid=1803535338) 
+
+[PROJECT POLESTAR HUB](https://drive.google.com/drive/folders/0B0Q9kSnEpt1_Ynl4REtQYllmNVE) with all the folders relevant to the project
 
 SMF 2.0 [General Overview 2018](https://docs.google.com/presentation/d/1o2aR651MYoEQB7LJiIkC0XGgSywLZTF2IdTihNKPBg8/edit#slide=id.p3)
 
