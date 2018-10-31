@@ -8,8 +8,19 @@ Design Sprint [Planning, timeline and tasks](https://docs.google.com/document/d/
 
 GAnalytics Group - [CE page on EMF site](https://docs.google.com/spreadsheets/d/1sSMWhY95zEmPJlWzf6_NxcrbRaDunmObsXqFL1Wp1uI/edit#gid=1894077569)
 
+Design - [InVision Prototype](https://projects.invisionapp.com/share/8YH5K7SFKM6#/screens/328504970_Trial)
+
+Mercury Sprint [Copy plan](https://docs.google.com/document/d/1w2lVPVco-rgYsxrYC8YAWnkLHsWj0JvDXw0APzZgIhg/edit?ts=5bbf0b49)
+
 ### Content:
 
 CE Mercury [Story Frame](https://docs.google.com/presentation/d/1BvhgsiKCMXk_qGc-VF-rqK6D5csRoxMRBNnQuPxXp14/edit#slide=id.g44bac36685_0_0)
 
-CE Mercury [Content](https://docs.google.com/document/d/1dD7w3eOGV8TkCEjwhNtnRm5uGPEo04WF44ralI8ED6M/edit#heading=h.xm3m5m4rvv25)
+CE Mercury [Content draft](https://docs.google.com/document/d/1dD7w3eOGV8TkCEjwhNtnRm5uGPEo04WF44ralI8ED6M/edit#heading=h.xm3m5m4rvv25)
+
+CE Mercury Content [round 1](https://docs.google.com/document/d/1zJjwI9p9hpxe9HwyYP4kwWiK5GlSXGk8iF3UVEMObyI/edit#heading=h.ueb2fr8679lx)
+
+
+
+
+
