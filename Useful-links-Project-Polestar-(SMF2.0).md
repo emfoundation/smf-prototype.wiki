@@ -4,7 +4,7 @@
 
 **Project Polestar (NOT SMF2.0)** - [Internal and external communications](https://docs.google.com/presentation/d/16s9VEaj01eF310N6Q_eMz7EkJgqbz_PYI0yh-sU-wdM/edit#slide=id.p3)
 
-Project Polestar Vision- [Project Update September 2018](https://docs.google.com/presentation/d/1slbapMVFa_USEUBCdOoHOpzitwGJZF77HIJK1eXABAI/edit#slide=id.g3f0acdbcaa_1_58)
+Project Polestar Vision- [Project Update November 2018](https://docs.google.com/presentation/d/1slbapMVFa_USEUBCdOoHOpzitwGJZF77HIJK1eXABAI/edit#slide=id.g3f0acdbcaa_1_58)
 
 Project Polestar - [Timeline 2018/2019](https://docs.google.com/spreadsheets/d/1D0uhKw6d1wE1c_ErH-r2tV3q8YXP9bIi6ThqK9-xou8/edit#gid=0)
 
