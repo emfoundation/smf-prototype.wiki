@@ -14,7 +14,7 @@ Design - [InVision Prototype](https://projects.invisionapp.com/share/8YH5K7SFKM6
 
 Mercury Sprint [Copy plan](https://docs.google.com/document/d/1w2lVPVco-rgYsxrYC8YAWnkLHsWj0JvDXw0APzZgIhg/edit?ts=5bbf0b49)
 
-Mercury prototype - [Testing Plan](https://docs.google.com/document/d/1R55V9O45cFW849KUJ6oHdrXdOxqJwvwKdchb8XoiLdE/edit)
+Mercury prototype - [Testing Plan](https://docs.google.com/document/d/1R55V9O45cFW849KUJ6oHdrXdOxqJwvwKdchb8XoiLdE/edit) & [Results](https://docs.google.com/spreadsheets/d/1fG0YaWpcMTAQ0YasYV8Cmfayyi_HQ36x9JYswbEE_VM/edit#gid=0)
 
 ### Content:
 
