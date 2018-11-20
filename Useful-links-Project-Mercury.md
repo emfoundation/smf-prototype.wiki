@@ -1,5 +1,7 @@
 ## PROJECT MERCURY
 
+### Project Mercury/Galaxy [Vision - November 2018](https://docs.google.com/presentation/d/1slbapMVFa_USEUBCdOoHOpzitwGJZF77HIJK1eXABAI/edit#slide=id.g3f0acdbcaa_1_58)
+
 ### Design Sprint:
 
 Project Mercury - [Design Sprint 2018](https://docs.google.com/presentation/d/16s9VEaj01eF310N6Q_eMz7EkJgqbz_PYI0yh-sU-wdM/edit#slide=id.p3)
