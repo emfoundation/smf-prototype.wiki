@@ -38,7 +38,9 @@ SMF2.0 Initial [Style Guide](https://docs.google.com/document/d/1OQfHuSfVegwRbC9
 
 Staging site:
 https://prototype.circulareconomy.space/
+
 User: emf
+
 Password: M3d1na42
 
 ### Design:
