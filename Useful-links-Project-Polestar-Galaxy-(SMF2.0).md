@@ -37,7 +37,9 @@ SMF2.0 Initial [Style Guide](https://docs.google.com/document/d/1OQfHuSfVegwRbC9
 **FASHION PROTOTYPE:**
 
 Staging site:
-http://smfprototype.circulareconomy.space/
+https://prototype.circulareconomy.space/
+User: emf
+Password: M3d1na42
 
 ### Design:
 
