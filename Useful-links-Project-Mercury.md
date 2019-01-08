@@ -12,11 +12,13 @@ Design Sprint [Planning, timeline and tasks](https://docs.google.com/document/d/
 
 GAnalytics Group - [CE page on EMF site](https://docs.google.com/spreadsheets/d/1sSMWhY95zEmPJlWzf6_NxcrbRaDunmObsXqFL1Wp1uI/edit#gid=1894077569)
 
-Design - [InVision Prototype](https://projects.invisionapp.com/share/8YH5K7SFKM6#/screens/328504970_Trial)
+Design - [InVision Prototype v.1](https://projects.invisionapp.com/share/8YH5K7SFKM6#/screens/328504970_Trial)
+
+Design - [InVision Prototype v.2](https://projects.invisionapp.com/share/8YH5K7SFKM6#/screens/330505718_Project-Mercury)
 
 Mercury Sprint [Copy plan](https://docs.google.com/document/d/1w2lVPVco-rgYsxrYC8YAWnkLHsWj0JvDXw0APzZgIhg/edit?ts=5bbf0b49)
 
-Mercury prototype - [Testing Plan](https://docs.google.com/document/d/1R55V9O45cFW849KUJ6oHdrXdOxqJwvwKdchb8XoiLdE/edit) & [Results](https://docs.google.com/spreadsheets/d/1fG0YaWpcMTAQ0YasYV8Cmfayyi_HQ36x9JYswbEE_VM/edit#gid=0)
+Mercury prototype - V.1 [Testing Plan](https://docs.google.com/document/d/1R55V9O45cFW849KUJ6oHdrXdOxqJwvwKdchb8XoiLdE/edit) & [Results](https://docs.google.com/spreadsheets/d/1fG0YaWpcMTAQ0YasYV8Cmfayyi_HQ36x9JYswbEE_VM/edit#gid=0)
 
 ### Content:
 
