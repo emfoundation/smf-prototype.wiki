@@ -8,7 +8,7 @@ Project Mercury - [Design Sprint 2018](https://docs.google.com/presentation/d/16
 
 Design Sprint [Planning, timeline and tasks](https://docs.google.com/document/d/1ipqqeebbhrB1IYJtgOW9fHD6KLyTnACqQ8oVmR72AlQ/edit)
 
-[Audicences & channels](https://docs.google.com/document/d/1fmvfdjGJCj6ggS-je3VglV_1854EiaSmeMkPlJt-7lM/edit?ts=5be0729e)
+[Audiences & channels](https://docs.google.com/document/d/1fmvfdjGJCj6ggS-je3VglV_1854EiaSmeMkPlJt-7lM/edit?ts=5be0729e)
 
 GAnalytics Group - [CE page on EMF site](https://docs.google.com/spreadsheets/d/1sSMWhY95zEmPJlWzf6_NxcrbRaDunmObsXqFL1Wp1uI/edit#gid=1894077569)
 
