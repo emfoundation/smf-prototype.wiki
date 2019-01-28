@@ -73,3 +73,5 @@ Fibers Prototype [Content + Context](https://docs.google.com/document/d/1mLBDCmP
 
 Preliminary [testing results for advisory board 2018](https://docs.google.com/document/d/1DIbnifDEMMaEPmzEH3gHUfy1bJiOx9hL0pwhJDdd87E/edit) 
 
+Fashion prototype testing 2018 - [Results Report](https://docs.google.com/presentation/d/1RAiqeMMlaUK6Uu1PT-7oo-hm-mTnJucIBKpA1CYYYlw/edit#slide=id.p1) 
+
