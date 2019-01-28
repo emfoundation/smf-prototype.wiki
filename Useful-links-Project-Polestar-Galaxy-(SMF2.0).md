@@ -21,9 +21,12 @@ Polestar/Mercury - [Competitor Analysis](https://docs.google.com/spreadsheets/d/
 Detailed [Core Audiences](https://drive.google.com/drive/folders/11211NiY9U9og_IgHM1BdUXZBHgxUfbDC) document
 
 Folder with other relevant [documents related to the audience research](https://drive.google.com/drive/folders/11211NiY9U9og_IgHM1BdUXZBHgxUfbDC ) developed in 2018
+
+Audience Research insights - [CELearning Register Your Interest 2018 (WUFOO form)](https://docs.google.com/presentation/d/1BecdLeSSj_Cwehz4xvVbNL51pCJOCJuorYDghyOFdlM/edit#slide=id.g4c36dc4766_0_5)
 ### UX:
 
 SMF 2.0 [UX Research Plan](https://docs.google.com/document/d/1CDHF-m7OgZD1BhFGSSjppWUv14J3dP8dPoYH3JPHwTQ/edit) (March - April 2018)
+
 
 ### Branding:
 
