@@ -6,6 +6,8 @@
 
 Project Polestar Vision- [Project Update November 2018](https://docs.google.com/presentation/d/1slbapMVFa_USEUBCdOoHOpzitwGJZF77HIJK1eXABAI/edit#slide=id.g3f0acdbcaa_1_58)
 
+Project Polestar [DIGITAL BRIEF](https://docs.google.com/document/d/1dVpw3lUNF-FVKrGyjh1WmZjyzRuIVNa3DBiIaQ6TAg0/edit)
+
 Project Polestar - [Timeline 2018/2019](https://docs.google.com/spreadsheets/d/1D0uhKw6d1wE1c_ErH-r2tV3q8YXP9bIi6ThqK9-xou8/edit#gid=0)
 
 Project Polestar - General Planing [Project Planning 2018](https://docs.google.com/spreadsheets/d/1wVA41BX0OjB_CHUJAKntvF9vz4q2FnYDhbBHrfzL1dQ/edit?ts=5a5cd1e8#gid=1803535338)
