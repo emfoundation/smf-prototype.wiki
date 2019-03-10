@@ -38,7 +38,7 @@ SMF2.0 Initial [Style Guide](https://docs.google.com/document/d/1OQfHuSfVegwRbC9
 
 
 
-## PROJECT GALAXY
+## PROJECT GALAXY 2018
 
 **FASHION PROTOTYPE:**
 
