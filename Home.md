@@ -1,1 +1,1 @@
-Welcome to the smf-prototype wiki!
+Welcome to the Mercury/Galaxy wiki!
