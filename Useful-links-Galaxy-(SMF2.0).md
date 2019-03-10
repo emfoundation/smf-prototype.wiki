@@ -36,3 +36,48 @@ SMF2.0 Branding [star & sentences ](https://docs.google.com/document/d/1Yj_aE_su
 
 SMF2.0 Initial [Style Guide](https://docs.google.com/document/d/1OQfHuSfVegwRbC9Elijfdu7znpGlhUDvsE3ylvTlvBY/edit?usp=sharing) (Pre Sas branding)
 
+
+
+## PROJECT GALAXY
+
+**FASHION PROTOTYPE:**
+
+Staging site:
+https://prototype.circulareconomy.space/
+
+User: emf
+
+Password: M3d1na42
+
+### Design:
+
+Invision Fashion Prototype [here](https://invis.io/4GK2O9YDWPN#/292264954_Landing)
+
+Mobile Design Folder [here](https://drive.google.com/open?id=1ndbn19FrtZ0HzV2vLovI-Sux9yf_M8hx)
+
+### Fashion Prototype:
+
+SMF 2.0 Prototype Workshop 1: [Agenda and outcomes](https://docs.google.com/document/d/1SyzoKVUxZ0_pn29MHo0sz24Iuf6_gFhBlN1vMyTIPvs/edit) (March 2018)
+
+SMF 2.0 Prototype Workshop 2: [Outcomes Features Brainstorm](https://docs.google.com/spreadsheets/d/1yExbJ3KXdgDKN0qOUeGbSVCXhLbCuo_mGwPFCQl3pL8/edit#gid=0)
+
+SMF 2.0 Prototype [Features and User Stories document](https://docs.google.com/document/d/184Qb4D84tSNswkV69f03z-Ej-2dgwxJ6TsFnTo6REpo/edit)
+
+SMF2.0 Prototype & Research: [What we want to learn depending on the audience](https://docs.google.com/spreadsheets/d/1eNHdTZev2ixr49VlVf5oA_4K4swzdHQ6BrE6YIy_L24/edit#gid=221596811)
+
+SMF2.0 Prototype [User flow](https://drive.google.com/open?id=18J_AdUCA7l7IrMVUJdf6pHZuBuC8c2E6)
+### Content:
+
+The first prototype is focused on fibers and fashion. Here is the MASTER doc with the
+[content review and the full list of assets](https://docs.google.com/spreadsheets/d/1Y6E3FwHdlcwdJDueLeu2XxfPOpkbI3wLOtYVJcT53Co/edit#gid=0) curated by Dale.
+
+Fibers Prototype [Content + Context](https://docs.google.com/document/d/1mLBDCmPR8fVbqOOHJRBQuYRnN2MgDIzROKy7vb7u9fU/edit#heading=h.dmhnw81j6omv)
+
+[Static text](https://docs.google.com/document/d/1-Wn-uOw75Lz7ZfmmlP-3svm4ijUmqn6xMbhvb3e1juQ/edit#heading=h.y7utb94us03z) for Prototype 1
+
+### Testing:
+
+Preliminary [testing results for advisory board 2018](https://docs.google.com/document/d/1DIbnifDEMMaEPmzEH3gHUfy1bJiOx9hL0pwhJDdd87E/edit) 
+
+Fashion prototype testing 2018 - [Results Report](https://docs.google.com/presentation/d/1RAiqeMMlaUK6Uu1PT-7oo-hm-mTnJucIBKpA1CYYYlw/edit#slide=id.p1) 
+
